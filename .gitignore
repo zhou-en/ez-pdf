@@ -15,3 +15,10 @@ ezpdf-wasm/pkg-*/
 # src/wasm is generated but committed: Vercel has no Rust toolchain.
 .vercel
 .env*
+
+# Local files that must never be committed (purged from history on 2026-12-03)
+settings.local.json
+tmux-client-*.log
+/output/
+/*.pdf
+/homebrew-tap/
